@@ -1,14 +1,20 @@
 {
   "packageName": "com.geely.stardrive",
-  "versionCode": 40,
-  "versionName": "2.0.8",
-  "apkUrl": "https://github.com/R9-7/StarDrive-release/releases/download/v2.0.8/StarDrive-2.0.8.apk",
-  "sha256": "6c8353d3649617f59b80c5fcae898f5f10a04757a25edee0666d7606b7ece9c5",
-  "size": 2597860,
+  "versionCode": 41,
+  "versionName": "2.1.0",
+  "apkUrl": "https://github.com/R9-7/StarDrive-release/releases/download/v2.1.0/StarDrive-2.1.0.apk",
+  "sha256": "5e5f2ad5ef2286c7fc6019ffee81d305077421fc70e0e71803d0cddf0ebb75e3",
+  "size": 2934677,
   "force": false,
   "minVersionCode": 0,
-  "publishedAt": "2026-11-28T19:03:25+08:00",
+  "publishedAt": "2026-11-29T14:47:49+08:00",
   "changelog": [
-    "修复副驾座椅实体按键识别"
+    "2.1.0",
+    "- 新增 HUD。",
+    "- 修复桌面卡片无法透明的问题。",
+    "- 优化导航状态逻辑。",
+    "更新提醒",
+    "- HUD 仅支持 21-23 款车型。",
+    "- 小部件透明需前往设置移除原车卡片蒙版，移除蒙版会导致某些系统界面变为透明，觉得影响可以恢复。"
   ]
 }
