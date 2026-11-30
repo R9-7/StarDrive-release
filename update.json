@@ -1,20 +1,23 @@
 {
   "packageName": "com.geely.stardrive",
-  "versionCode": 41,
-  "versionName": "2.1.0",
-  "apkUrl": "https://github.com/R9-7/StarDrive-release/releases/download/v2.1.0/StarDrive-2.1.0.apk",
-  "sha256": "5e5f2ad5ef2286c7fc6019ffee81d305077421fc70e0e71803d0cddf0ebb75e3",
-  "size": 2934677,
+  "versionCode": 42,
+  "versionName": "2.1.1",
+  "apkUrl": "https://github.com/R9-7/StarDrive-release/releases/download/v2.1.1/StarDrive-2.1.1.apk",
+  "sha256": "8aec840afe4bc9d6552e9020de91e078f3223a09aebd2739468b32c427d58b69",
+  "size": 2839603,
   "force": false,
   "minVersionCode": 0,
-  "publishedAt": "2026-11-29T14:47:49+08:00",
+  "publishedAt": "2026-11-30T18:44:01+08:00",
   "changelog": [
-    "2.1.0",
-    "- 新增 HUD。",
-    "- 修复桌面卡片无法透明的问题。",
-    "- 优化导航状态逻辑。",
-    "更新提醒",
-    "- HUD 仅支持 21-23 款车型。",
-    "- 小部件透明需前往设置移除原车卡片蒙版，移除蒙版会导致某些系统界面变为透明，觉得影响可以恢复。"
+    "HUD",
+    "- 新增 雪地模式",
+    "- 新增 发动机启停状态显示",
+    "- 新增 导航超速提醒（测试阶段）",
+    "- 新增 遮罩层（遮挡原车蓝色箭头）",
+    "- 新增 HUD 方案系统：默认/导航/巡航模式 + 最多 5 个自定义方案，可随导航巡航状态自动切换，WHUD/ARHUD 各自独立",
+    "- 修复档位等文字组件无法贴到画布边缘",
+    "语音助手",
+    "- 新增 语音切换 HUD 方案：支持「切换HUD默认模式 / 导航模式 / 巡航模式」「切换HUD方案 方案名」，支持“抬头显示”和组合指令",
+    "- 修复若干bug"
   ]
 }
