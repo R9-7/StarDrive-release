@@ -1,15 +1,16 @@
 {
   "packageName": "com.geely.stardrive",
-  "versionCode": 46,
+  "versionCode": 47,
   "versionName": "2.1.5",
   "apkUrl": "https://github.com/R9-7/StarDrive-release/releases/download/v2.1.5/StarDrive-2.1.5.apk",
-  "sha256": "b53252b7700c21d7a5310e96054c28264190fb37cf2fc82091b5bc448aae2c54",
-  "size": 3057217,
+  "sha256": "166ea0a3d6d05773419d60cee203d16d5d712f2fd68a08cedbc0526fa2067215",
+  "size": 3058473,
   "force": false,
   "minVersionCode": 0,
-  "publishedAt": "2026-12-01T17:28:04+08:00",
+  "publishedAt": "2026-12-01T17:36:19+08:00",
   "changelog": [
     "- 新增HUD盲区组件。",
+    "- 添加盲区组件时显示测试阶段免责提示，同意后才会加入画布。",
     "- 提醒：使用盲区组件会抢占原车360左右两侧画面，如需恢复移除组件后重启车机即可。"
   ]
 }
