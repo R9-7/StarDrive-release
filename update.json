@@ -1,15 +1,15 @@
 {
   "packageName": "com.geely.stardrive",
-  "versionCode": 44,
-  "versionName": "2.1.2",
-  "apkUrl": "https://github.com/R9-7/StarDrive-release/releases/download/v2.1.2/StarDrive-2.1.2.apk",
-  "sha256": "76eed8a82207a1d625f8d1f574ba3fb2eb0698b29c4c5b9c0903f4f95914e73f",
-  "size": 2840163,
+  "versionCode": 45,
+  "versionName": "2.1.13",
+  "apkUrl": "https://github.com/R9-7/StarDrive-release/releases/download/v2.1.13/StarDrive-2.1.13.apk",
+  "sha256": "0dac2f32a3f1a25f04519c828a7f6d828546d2422b5d4275a5c3c89688813985",
+  "size": 3057213,
   "force": false,
   "minVersionCode": 0,
-  "publishedAt": "2026-11-30T21:27:12+08:00",
+  "publishedAt": "2026-12-01T17:20:11+08:00",
   "changelog": [
-    "修复HUD模式切换",
-    "修复方控异常"
+    "- 新增HUD盲区组件。",
+    "- 提醒：使用盲区组件会抢占原车360左右两侧画面，如需恢复移除组件后重启车机即可。"
   ]
 }
