@@ -1,16 +1,19 @@
 {
   "packageName": "com.geely.stardrive",
-  "versionCode": 48,
-  "versionName": "2.1.6",
-  "apkUrl": "https://github.com/R9-7/StarDrive-release/releases/download/v2.1.6/StarDrive-2.1.6.apk",
-  "sha256": "499efe221cdc72d7e492e4d755ae48af5918ff0a2159c082cb617b2d4c4445e1",
-  "size": 3058473,
+  "versionCode": 50,
+  "versionName": "2.1.8",
+  "apkUrl": "https://github.com/R9-7/StarDrive-release/releases/download/v2.1.8/StarDrive-2.1.8.apk",
+  "sha256": "2aa058b6c99539d8e6ab28bf291cdd75b53ffc3a1d7564cf97f90d9e9d3ecc57",
+  "size": 3299423,
   "force": false,
   "minVersionCode": 0,
-  "publishedAt": "2026-12-01T17:44:07+08:00",
+  "publishedAt": "2026-12-03T16:40:38+08:00",
   "changelog": [
-    "- 新增HUD盲区组件。",
-    "- 添加盲区组件时显示测试阶段免责提示，同意后才会加入画布。",
-    "- 提醒：使用盲区组件会抢占原车360左右两侧画面，如需恢复移除组件后重启车机即可。"
+    "新增原车仪表卡片接管",
+    "新增HUD小地图功能（测试阶段功能不稳定）",
+    "风险告知",
+    "- HUD 小地图为实验性功能，可能导致车机卡顿或其他显示异常",
+    "- 请勿在行驶中依赖 HUD 小地图显示，行车信息一律以原车仪表为准",
+    "- 出现异常请立即关闭 HUD 小地图或卸载本版本，必要时重启车机"
   ]
 }
