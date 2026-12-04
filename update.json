@@ -1,20 +1,16 @@
 {
   "packageName": "com.geely.stardrive",
-  "versionCode": 51,
-  "versionName": "2.1.9",
-  "apkUrl": "https://github.com/R9-7/StarDrive-release/releases/download/v2.1.9/StarDrive-2.1.9.apk",
-  "sha256": "f9619ab2181d770591afc967eb70af87e8c90f9e45f9b00ae005ea787244a636",
-  "size": 3300227,
+  "versionCode": 52,
+  "versionName": "2.2.0",
+  "apkUrl": "https://github.com/R9-7/StarDrive-release/releases/download/v2.2.0/StarDrive-2.2.0.apk",
+  "sha256": "5d141116be5b79687c1f59aabb344ae25ba77d7ab9e8dcae62681a10adcf2f33",
+  "size": 3314835,
   "force": false,
   "minVersionCode": 0,
-  "publishedAt": "2026-12-03T18:28:32+08:00",
+  "publishedAt": "2026-12-04T16:45:46+08:00",
   "changelog": [
-    "修复音乐卡片跳转",
-    "新增原车仪表卡片接管",
-    "新增HUD小地图功能（测试阶段功能不稳定）",
-    "风险告知",
-    "- HUD 小地图为实验性功能，可能导致车机卡顿或其他显示异常",
-    "- 请勿在行驶中依赖 HUD 小地图显示，行车信息一律以原车仪表为准",
-    "- 出现异常请立即关闭 HUD 小地图或卸载本版本，必要时重启车机"
+    "- 修复小地图开启后无法飞屏。",
+    "- 已开启使用小地图的移除重新注入使用。",
+    "- （hud仅支持21-23款）"
   ]
 }
