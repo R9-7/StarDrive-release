@@ -1,16 +1,18 @@
 {
   "packageName": "com.geely.stardrive",
-  "versionCode": 52,
-  "versionName": "2.2.0",
-  "apkUrl": "https://github.com/R9-7/StarDrive-release/releases/download/v2.2.0/StarDrive-2.2.0.apk",
-  "sha256": "5d141116be5b79687c1f59aabb344ae25ba77d7ab9e8dcae62681a10adcf2f33",
-  "size": 3314835,
+  "versionCode": 53,
+  "versionName": "2.2.1",
+  "apkUrl": "https://github.com/R9-7/StarDrive-release/releases/download/v2.2.1/StarDrive-2.2.1.apk",
+  "sha256": "ccf6e6d8047ab1f3ca167db2cc2a85be9a5df5b1cd4dcaa1eed905e9e1819862",
+  "size": 3317675,
   "force": false,
   "minVersionCode": 0,
-  "publishedAt": "2026-12-04T16:45:46+08:00",
+  "publishedAt": "2026-12-04T21:18:18+08:00",
   "changelog": [
-    "- 修复小地图开启后无法飞屏。",
-    "- 已开启使用小地图的移除重新注入使用。",
-    "- （hud仅支持21-23款）"
+    "修复路口放大图不显示",
+    "修复胎压组件雪地模式无法调节",
+    "移除首页车模卡片",
+    "新增首页车辆数据显示",
+    "新增hud车内车外温度组件"
   ]
 }
