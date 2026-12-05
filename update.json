@@ -1,14 +1,15 @@
 {
   "packageName": "com.geely.stardrive",
-  "versionCode": 55,
-  "versionName": "2.2.3",
-  "apkUrl": "https://github.com/R9-7/StarDrive-release/releases/download/v2.2.3/StarDrive-2.2.3.apk",
-  "sha256": "015ef23c01f40864b62ea4eb66413514efb8524573fb24611b04cabfd238e49d",
-  "size": 3286699,
+  "versionCode": 56,
+  "versionName": "2.2.5",
+  "apkUrl": "https://github.com/R9-7/StarDrive-release/releases/download/v2.2.5/StarDrive-2.2.5.apk",
+  "sha256": "8e341b7380e6e0ca01b40e5690d0b33c361f2c29b6deede3a99f8c9ae3d15eb7",
+  "size": 3287691,
   "force": false,
   "minVersionCode": 0,
-  "publishedAt": "2026-12-05T18:39:16+08:00",
+  "publishedAt": "2026-12-05T22:39:28+08:00",
   "changelog": [
-    "新增HUD原车地图组件裁剪"
+    "修复小地图无法拖拽放大",
+    "修复自动驻车显示异常"
   ]
 }
