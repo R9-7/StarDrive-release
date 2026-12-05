@@ -1,18 +1,18 @@
 {
   "packageName": "com.geely.stardrive",
-  "versionCode": 53,
-  "versionName": "2.2.1",
-  "apkUrl": "https://github.com/R9-7/StarDrive-release/releases/download/v2.2.1/StarDrive-2.2.1.apk",
-  "sha256": "ccf6e6d8047ab1f3ca167db2cc2a85be9a5df5b1cd4dcaa1eed905e9e1819862",
-  "size": 3317675,
+  "versionCode": 54,
+  "versionName": "2.2.2",
+  "apkUrl": "https://github.com/R9-7/StarDrive-release/releases/download/v2.2.2/StarDrive-2.2.2.apk",
+  "sha256": "4c655cfe3a94897d9f78fa72395e3d70440efb5e8afa217e9fd2b6c518401736",
+  "size": 3279583,
   "force": false,
   "minVersionCode": 0,
-  "publishedAt": "2026-12-04T21:18:18+08:00",
+  "publishedAt": "2026-12-05T17:18:50+08:00",
   "changelog": [
-    "修复路口放大图不显示",
-    "修复胎压组件雪地模式无法调节",
-    "移除首页车模卡片",
-    "新增首页车辆数据显示",
-    "新增hud车内车外温度组件"
+    "新增区间测速组件（测试功能，准确性存在不确定性，请谨慎使用）",
+    "新增绿波组件（测试功能，准确性存在不确定性，请谨慎使用）",
+    "新增路线进度条",
+    "修复原车地图组件显示问题",
+    "修复 24-25 闪退问题"
   ]
 }
