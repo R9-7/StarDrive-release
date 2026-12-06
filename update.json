@@ -1,24 +1,17 @@
 {
   "packageName": "com.geely.stardrive",
-  "versionCode": 57,
-  "versionName": "2.2.6",
-  "apkUrl": "https://github.com/R9-7/StarDrive-release/releases/download/v2.2.6/StarDrive-2.2.6.apk",
-  "sha256": "5513e485aa00899e0d0ebe1c3dcc952b28efcc2ece7e9eb166252dca4c4cd8e0",
-  "size": 3346415,
+  "versionCode": 58,
+  "versionName": "2.2.7",
+  "apkUrl": "https://github.com/R9-7/StarDrive-release/releases/download/v2.2.7/StarDrive-2.2.7.apk",
+  "sha256": "5d14dc53adde00a57724ad769a536929f014844f530cef195baf99aabe1a06d9",
+  "size": 3361851,
   "force": false,
   "minVersionCode": 0,
-  "publishedAt": "2026-12-06T15:21:31+08:00",
+  "publishedAt": "2026-12-06T22:54:52+08:00",
   "changelog": [
-    "小部件",
-    "- 座椅通风加热适配24-25",
-    "- 主驾座椅记忆适配24-25",
-    "屏保",
-    "- 新增天气、音乐、车内外温度组件",
-    "通用",
-    "- 新增360转向联动（可用车型待验证）",
-    "- 新增dock栏添加第三方应用（支持主副屏，可用车型待验证）",
-    "- 修复频谱闪退",
-    "- 修复HUD小地图开机自启",
-    "- 修复若干bug"
+    "新增保养里程天数显示。",
+    "修复转向联动角度。",
+    "优化软件界面布局。",
+    "修复若干bug"
   ]
 }
