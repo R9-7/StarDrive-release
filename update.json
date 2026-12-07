@@ -1,17 +1,17 @@
 {
   "packageName": "com.geely.stardrive",
-  "versionCode": 58,
-  "versionName": "2.2.7",
-  "apkUrl": "https://github.com/R9-7/StarDrive-release/releases/download/v2.2.7/StarDrive-2.2.7.apk",
-  "sha256": "5d14dc53adde00a57724ad769a536929f014844f530cef195baf99aabe1a06d9",
-  "size": 3361851,
+  "versionCode": 59,
+  "versionName": "2.2.8",
+  "apkUrl": "https://github.com/R9-7/StarDrive-release/releases/download/v2.2.8/StarDrive-2.2.8.apk",
+  "sha256": "11f3776f0ba164a0949528580e512dee54439a482ce4307b8844a2839730cbea",
+  "size": 3367559,
   "force": false,
   "minVersionCode": 0,
-  "publishedAt": "2026-12-06T22:54:52+08:00",
+  "publishedAt": "2026-12-07T16:57:49+08:00",
   "changelog": [
-    "新增保养里程天数显示。",
-    "修复转向联动角度。",
-    "优化软件界面布局。",
-    "修复若干bug"
+    "移除副屏常亮功能（无效移除）",
+    "新增360倒挡方向联动",
+    "设置页布局优化",
+    "修复hud歌词位移"
   ]
 }
