@@ -1,17 +1,15 @@
 {
   "packageName": "com.geely.stardrive",
-  "versionCode": 59,
-  "versionName": "2.2.8",
-  "apkUrl": "https://github.com/R9-7/StarDrive-release/releases/download/v2.2.8/StarDrive-2.2.8.apk",
-  "sha256": "11f3776f0ba164a0949528580e512dee54439a482ce4307b8844a2839730cbea",
-  "size": 3367559,
+  "versionCode": 60,
+  "versionName": "2.2.9",
+  "apkUrl": "https://github.com/R9-7/StarDrive-release/releases/download/v2.2.9/StarDrive-2.2.9.apk",
+  "sha256": "cac16878eca41401439590fb94e457de8a662453c45f9bb455095016bc4d0bf1",
+  "size": 3367991,
   "force": false,
   "minVersionCode": 0,
-  "publishedAt": "2026-12-07T16:57:49+08:00",
+  "publishedAt": "2026-12-07T22:35:31+08:00",
   "changelog": [
-    "移除副屏常亮功能（无效移除）",
-    "新增360倒挡方向联动",
-    "设置页布局优化",
-    "修复hud歌词位移"
+    "优化hud小地图显示",
+    "修复歌曲信息组件位移"
   ]
 }
