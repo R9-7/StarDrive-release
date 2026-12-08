@@ -1,15 +1,17 @@
 {
   "packageName": "com.geely.stardrive",
-  "versionCode": 60,
-  "versionName": "2.2.9",
-  "apkUrl": "https://github.com/R9-7/StarDrive-release/releases/download/v2.2.9/StarDrive-2.2.9.apk",
-  "sha256": "cac16878eca41401439590fb94e457de8a662453c45f9bb455095016bc4d0bf1",
-  "size": 3367991,
+  "versionCode": 61,
+  "versionName": "2.3.0",
+  "apkUrl": "https://github.com/R9-7/StarDrive-release/releases/download/v2.3.0/StarDrive-2.3.0.apk",
+  "sha256": "8d5c01dab200d2bd8beac29cb1d236a1185d7f2da2a080fba624b0654b58549f",
+  "size": 3377103,
   "force": false,
   "minVersionCode": 0,
-  "publishedAt": "2026-12-07T22:35:31+08:00",
+  "publishedAt": "2026-12-08T14:34:02+08:00",
   "changelog": [
-    "优化hud小地图显示",
-    "修复歌曲信息组件位移"
+    "新增HUD盲区影像裁剪（23款）。",
+    "新增HUD D档位模拟开关。",
+    "优化音乐封面加载。",
+    "21-23款开启屏保功能即为副屏常亮。"
   ]
 }
