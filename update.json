@@ -1,17 +1,14 @@
 {
   "packageName": "com.geely.stardrive",
-  "versionCode": 63,
-  "versionName": "2.3.2",
-  "apkUrl": "https://github.com/R9-7/StarDrive-release/releases/download/v2.3.2/StarDrive-2.3.2.apk",
-  "sha256": "45edae655c004a2422abb268221fa352761836e191499348f1c1b1a1067bf079",
-  "size": 3411243,
+  "versionCode": 66,
+  "versionName": "2.3.3",
+  "apkUrl": "https://github.com/R9-7/StarDrive-release/releases/download/v2.3.3/StarDrive-2.3.3.apk",
+  "sha256": "e39e0885c8159b6f3cc18c7f32d24ca4e4591d18810d33dc02dba8234a4de2a6",
+  "size": 3416467,
   "force": false,
   "minVersionCode": 0,
-  "publishedAt": "2026-12-09T18:46:03+08:00",
+  "publishedAt": "2026-12-09T23:24:07+08:00",
   "changelog": [
-    "语音助手",
-    "新增第三方音乐点歌",
-    "新增免唤醒点歌",
-    "注意：仅支持网易云音乐车机版、酷狗音乐车机版、汽水音乐车机版、酷我音乐车机版。修改版需以实际效果为准。酷我音乐车机版目前仅支持前台点歌。"
+    "修复汽水音乐免唤醒切歌"
   ]
 }
