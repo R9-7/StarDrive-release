@@ -1,16 +1,17 @@
 {
   "packageName": "com.geely.stardrive",
-  "versionCode": 62,
-  "versionName": "2.3.1",
-  "apkUrl": "https://github.com/R9-7/StarDrive-release/releases/download/v2.3.1/StarDrive-2.3.1.apk",
-  "sha256": "89db4ae01a5db7d3bf7bb22935d59d31d3521f752e324bfcc7b630fa5685bf9f",
-  "size": 3386543,
+  "versionCode": 63,
+  "versionName": "2.3.2",
+  "apkUrl": "https://github.com/R9-7/StarDrive-release/releases/download/v2.3.2/StarDrive-2.3.2.apk",
+  "sha256": "45edae655c004a2422abb268221fa352761836e191499348f1c1b1a1067bf079",
+  "size": 3411243,
   "force": false,
   "minVersionCode": 0,
-  "publishedAt": "2026-12-09T13:55:56+08:00",
+  "publishedAt": "2026-12-09T18:46:03+08:00",
   "changelog": [
-    "小地图新增设置开机自动进入地图巡航",
-    "开机任务新增点火启动应用",
-    "优化HUD小地图自启动"
+    "语音助手",
+    "新增第三方音乐点歌",
+    "新增免唤醒点歌",
+    "注意：仅支持网易云音乐车机版、酷狗音乐车机版、汽水音乐车机版、酷我音乐车机版。修改版需以实际效果为准。酷我音乐车机版目前仅支持前台点歌。"
   ]
 }
