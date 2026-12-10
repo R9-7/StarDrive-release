@@ -1,14 +1,17 @@
 {
   "packageName": "com.geely.stardrive",
-  "versionCode": 66,
-  "versionName": "2.3.3",
-  "apkUrl": "https://github.com/R9-7/StarDrive-release/releases/download/v2.3.3/StarDrive-2.3.3.apk",
-  "sha256": "e39e0885c8159b6f3cc18c7f32d24ca4e4591d18810d33dc02dba8234a4de2a6",
-  "size": 3416467,
+  "versionCode": 67,
+  "versionName": "2.3.5",
+  "apkUrl": "https://github.com/R9-7/StarDrive-release/releases/download/v2.3.5/StarDrive-2.3.5.apk",
+  "sha256": "fe673b0ab925f548e5e65d1ca94f8571b810f705157af8cef66cf0b6e6a134cc",
+  "size": 3408215,
   "force": false,
   "minVersionCode": 0,
-  "publishedAt": "2026-12-09T23:24:07+08:00",
+  "publishedAt": "2026-12-10T16:17:00+08:00",
   "changelog": [
-    "修复汽水音乐免唤醒切歌"
+    "修复语音助手频繁唤醒",
+    "优化HUD小地图启动",
+    "HUD小地图箭头下移",
+    "移除HUD盲区影像画面矫正"
   ]
 }
