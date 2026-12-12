@@ -1,16 +1,16 @@
 {
   "packageName": "com.geely.stardrive",
-  "versionCode": 68,
-  "versionName": "2.3.6",
-  "apkUrl": "https://github.com/R9-7/StarDrive-release/releases/download/v2.3.6/StarDrive-2.3.6.apk",
-  "sha256": "1fdeaee4ff4e21752577e9b935d4235de9777976a758ccdc684e5e1dc1e909f4",
-  "size": 3407587,
+  "versionCode": 69,
+  "versionName": "2.3.7",
+  "apkUrl": "https://github.com/R9-7/StarDrive-release/releases/download/v2.3.7/StarDrive-2.3.7.apk",
+  "sha256": "1c10ce25921dd80a3bc740d0ad12ab31fb9d1920ebd0799b190a77e02ae7418c",
+  "size": 3406599,
   "force": false,
   "minVersionCode": 0,
-  "publishedAt": "2026-12-12T18:07:19+08:00",
+  "publishedAt": "2026-12-12T22:47:52+08:00",
   "changelog": [
-    "HUD",
-    "- 修复巡航红绿灯组件异常",
-    "- 修复小地图箭头异常"
+    "- 修复巡航红绿灯显示",
+    "- 优化HUD档位识别",
+    "- 优化HUD自动驻车识别"
   ]
 }
