@@ -3,14 +3,15 @@
   "versionCode": 69,
   "versionName": "2.3.7",
   "apkUrl": "https://github.com/R9-7/StarDrive-release/releases/download/v2.3.7/StarDrive-2.3.7.apk",
-  "sha256": "1c10ce25921dd80a3bc740d0ad12ab31fb9d1920ebd0799b190a77e02ae7418c",
-  "size": 3406599,
+  "sha256": "fcd5bad8e52235b739829569d6e23bef88a0b1ef831c16af5590231be649921c",
+  "size": 3406895,
   "force": false,
   "minVersionCode": 0,
-  "publishedAt": "2026-12-12T22:47:52+08:00",
+  "publishedAt": "2026-12-12T23:45:15+08:00",
   "changelog": [
     "- 修复巡航红绿灯显示",
     "- 优化HUD档位识别",
-    "- 优化HUD自动驻车识别"
+    "- 优化HUD自动驻车识别",
+    "- 优化歌词获取"
   ]
 }
