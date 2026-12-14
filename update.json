@@ -1,15 +1,15 @@
 {
   "packageName": "com.geely.stardrive",
-  "versionCode": 72,
-  "versionName": "2.3.10",
-  "apkUrl": "https://github.com/R9-7/StarDrive-release/releases/download/v2.3.10/StarDrive-2.3.10.apk",
-  "sha256": "23b3c9fc13fdbe5a84a1b95b47f3e17fe41a153174bbd6f7c9c955fb9f71e9f5",
-  "size": 3513273,
+  "versionCode": 73,
+  "versionName": "2.3.11",
+  "apkUrl": "https://github.com/R9-7/StarDrive-release/releases/download/v2.3.11/StarDrive-2.3.11.apk",
+  "sha256": "399616b0ac93da38e230ca50b30f03e59119e0679e0d2bc8bb5edc5c51f274fc",
+  "size": 3514397,
   "force": false,
   "minVersionCode": 0,
-  "publishedAt": "2026-12-14T14:25:23+08:00",
+  "publishedAt": "2026-12-14T17:46:12+08:00",
   "changelog": [
-    "优化HUD组件字体尺寸",
-    "优化HUD布局"
+    "- 优化HUD组件UI",
+    "- 优化稳定性"
   ]
 }
