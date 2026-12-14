@@ -1,16 +1,15 @@
 {
   "packageName": "com.geely.stardrive",
-  "versionCode": 71,
-  "versionName": "2.3.9",
-  "apkUrl": "https://github.com/R9-7/StarDrive-release/releases/download/v2.3.9/StarDrive-2.3.9.apk",
-  "sha256": "8375965d3fad090d58dcbae2344ed76acf46254a87e84dd9ae95a67582f9145e",
-  "size": 3408943,
+  "versionCode": 72,
+  "versionName": "2.3.10",
+  "apkUrl": "https://github.com/R9-7/StarDrive-release/releases/download/v2.3.10/StarDrive-2.3.10.apk",
+  "sha256": "23b3c9fc13fdbe5a84a1b95b47f3e17fe41a153174bbd6f7c9c955fb9f71e9f5",
+  "size": 3513273,
   "force": false,
   "minVersionCode": 0,
-  "publishedAt": "2026-12-14T02:21:35+08:00",
+  "publishedAt": "2026-12-14T14:25:23+08:00",
   "changelog": [
-    "- 修复歌词乱码",
-    "- 优化HUD布局",
-    "- 油量组件新增随油量变色"
+    "优化HUD组件字体尺寸",
+    "优化HUD布局"
   ]
 }
