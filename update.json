@@ -1,18 +1,18 @@
 {
   "packageName": "com.geely.stardrive",
-  "versionCode": 74,
-  "versionName": "2.3.12",
-  "apkUrl": "https://github.com/R9-7/StarDrive-release/releases/download/v2.3.12/StarDrive-2.3.12.apk",
-  "sha256": "f99566f090333a584905f4874253495161a9e05eba8529ae6427f65a2737f8f5",
-  "size": 3515857,
+  "versionCode": 76,
+  "versionName": "2.3.13",
+  "apkUrl": "https://github.com/R9-7/StarDrive-release/releases/download/v2.3.13/StarDrive-2.3.13.apk",
+  "sha256": "14647a83f7789ffb5d0ac4da8a3423235f92aa7edd48164be5195c3f5a7cb19f",
+  "size": 3575058,
   "force": false,
   "minVersionCode": 0,
-  "publishedAt": "2026-12-15T16:05:38+08:00",
+  "publishedAt": "2026-12-16T17:52:07+08:00",
   "changelog": [
-    "- 天气数据改用中国天气网，原车天气兜底",
-    "- 修复当前天气显示滞后（多云/阴不一致）",
-    "- 天气数据 5 分钟自动刷新，风向风力更及时",
-    "- 昼夜切换时间对齐中国天气网",
-    "- 修复负温度地区高低温显示为 --°/--°"
+    "- 导航转向图标全部换成原厂矢量图标，覆盖环岛、隧道、匝道、服务区等全部动作",
+    "- 修复斜向转弯图标显示错误、环岛出口序号跳动的问题",
+    "- 修复隧道放大图显示整块粉色底的问题",
+    "- 区间测速、绿波卡片改版：缩小尺寸、超速自动变红、长文本自动缩放",
+    "- 小地图新增 2D/3D 视角切换与缩放档位调节（10~20 档或自动）"
   ]
 }
