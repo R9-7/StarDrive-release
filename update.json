@@ -1,21 +1,14 @@
 {
   "packageName": "com.geely.stardrive",
-  "versionCode": 78,
-  "versionName": "2.3.16",
-  "apkUrl": "https://github.com/R9-7/StarDrive-release/releases/download/v2.3.16/StarDrive-2.3.16.apk",
-  "sha256": "5fe793d1e8120014b9ecfacf6519f11f4aab59f9740c73b57aa1a7a5a63ad3c8",
-  "size": 3674458,
+  "versionCode": 79,
+  "versionName": "2.3.17",
+  "apkUrl": "https://github.com/R9-7/StarDrive-release/releases/download/v2.3.17/StarDrive-2.3.17.apk",
+  "sha256": "1e6ba43578ad21f4e7486fe7f3833d03e020b64ae7aeeaa8df490b5225fa3b43",
+  "size": 3673790,
   "force": false,
   "minVersionCode": 0,
-  "publishedAt": "2026-12-17T16:37:31+08:00",
+  "publishedAt": "2026-12-17T21:43:32+08:00",
   "changelog": [
-    "- 新增歌词组件多彩流动效果",
-    "- 新增服务区/收费站卡片",
-    "- 新增近光灯、远光灯、示宽灯、后雾灯组件",
-    "- 车道条支持公交、潮汐等特殊车道",
-    "- 优化组件分组与命名",
-    "- 修复胎压组件显示",
-    "- 新增巡航红绿灯竖版",
-    "- 优化路况条圆角比例"
+    "优化红绿灯组件布局"
   ]
 }
