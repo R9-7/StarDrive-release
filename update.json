@@ -9,6 +9,6 @@
   "minVersionCode": 0,
   "publishedAt": "2026-12-17T21:43:32+08:00",
   "changelog": [
-    "优化红绿灯组件布局"
+    "- 优化红绿灯组件布局"
   ]
 }
