@@ -1,18 +1,19 @@
 {
   "packageName": "com.geely.stardrive",
-  "versionCode": 76,
-  "versionName": "2.3.13",
-  "apkUrl": "https://github.com/R9-7/StarDrive-release/releases/download/v2.3.13/StarDrive-2.3.13.apk",
-  "sha256": "14647a83f7789ffb5d0ac4da8a3423235f92aa7edd48164be5195c3f5a7cb19f",
-  "size": 3575058,
+  "versionCode": 77,
+  "versionName": "2.3.15",
+  "apkUrl": "https://github.com/R9-7/StarDrive-release/releases/download/v2.3.15/StarDrive-2.3.15.apk",
+  "sha256": "40acab917921fc033d560c3ef684c18d3fe36d48a0d783ef7f67d3b075b482c6",
+  "size": 3655022,
   "force": false,
   "minVersionCode": 0,
-  "publishedAt": "2026-12-16T17:52:07+08:00",
+  "publishedAt": "2026-12-17T14:40:27+08:00",
   "changelog": [
-    "- 导航转向图标全部换成原厂矢量图标，覆盖环岛、隧道、匝道、服务区等全部动作",
-    "- 修复斜向转弯图标显示错误、环岛出口序号跳动的问题",
-    "- 修复隧道放大图显示整块粉色底的问题",
-    "- 区间测速、绿波卡片改版：缩小尺寸、超速自动变红、长文本自动缩放",
-    "- 小地图新增 2D/3D 视角切换与缩放档位调节（10~20 档或自动）"
+    "HUD：",
+    "- 新增服务区/收费站卡片",
+    "- 新增近光灯、远光灯、示宽灯、后雾灯组件",
+    "- 车道条支持公交、潮汐等特殊车道",
+    "- 优化组件分组与命名",
+    "- 修复胎压组件显示"
   ]
 }
