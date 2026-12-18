@@ -1,20 +1,16 @@
 {
   "packageName": "com.geely.stardrive",
-  "versionCode": 80,
-  "versionName": "2.3.18",
-  "apkUrl": "https://github.com/R9-7/StarDrive-release/releases/download/v2.3.18/StarDrive-2.3.18.apk",
-  "sha256": "0739fbaefd2911deafba15e8545bff2e3a11de5fe2425c21b09c5c10057f284b",
-  "size": 3690086,
+  "versionCode": 81,
+  "versionName": "2.3.19",
+  "apkUrl": "https://github.com/R9-7/StarDrive-release/releases/download/v2.3.19/StarDrive-2.3.19.apk",
+  "sha256": "0bbcee0694ff35162995191e72b79f5ff46fc3245117c3285ee32add657a512f",
+  "size": 3692866,
   "force": false,
   "minVersionCode": 0,
-  "publishedAt": "2026-12-17T23:44:42+08:00",
+  "publishedAt": "2026-12-18T21:12:07+08:00",
   "changelog": [
-    "新增屏保图片多选轮播，可逐张裁剪、设置5秒~5分钟轮播间隔、顺序或随机播放，并支持手动排序",
-    "新增HUD布局导出/导入，WHUD与ARHUD全部布局方案可备份成文件并整体恢复",
-    "通用设置新增「开机自动开启WiFi」，点火开机后自动打开WiFi",
-    "优化巡航红绿灯100秒三位数读秒：竖版拉开灯列间距并按三位数预留，横版自动加宽不挤压灯球",
-    "HUD编辑页「保存布局」等6个按键移至第二行，编辑提示文案与「未投放」状态显示优化",
-    "开启接管原车屏保键后自动禁用原车屏保，关闭即自动恢复，禁用失败时开关自动回弹",
-    "悬浮组件设置页把网格/吸附/锁定比例移到画布编辑区，投放目标卡片默认折叠"
+    "优化服务区组件文字尺寸",
+    "移除近光灯、示宽灯、后雾灯组件",
+    "驾驶模式组件新增竖版"
   ]
 }
