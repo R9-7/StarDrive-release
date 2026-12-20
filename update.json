@@ -1,18 +1,19 @@
 {
   "packageName": "com.geely.stardrive",
-  "versionCode": 85,
-  "versionName": "2.5.0",
-  "apkUrl": "https://github.com/R9-7/StarDrive-release/releases/download/v2.5.0/StarDrive-2.5.0.apk",
-  "sha256": "db67c05ae809e5bbe40253a0eccee98152795a3f48661a748cdee0d66de89ef6",
-  "size": 3704149,
+  "versionCode": 86,
+  "versionName": "2.5.1",
+  "apkUrl": "https://github.com/R9-7/StarDrive-release/releases/download/v2.5.1/StarDrive-2.5.1.apk",
+  "sha256": "88c1e99da538b33008d09a6e438327a011647e24ab88f6576d069bf0c56251d7",
+  "size": 2754630,
   "force": false,
   "minVersionCode": 0,
-  "publishedAt": "2026-12-21T00:28:25+08:00",
+  "publishedAt": "2026-12-21T00:40:00+08:00",
   "changelog": [
     "HUD：",
     "新增瞬时、本次、小计油耗组件",
     "优化小地图出图时间",
     "修复车道显示异常",
-    "优化稳定性"
+    "优化稳定性",
+    "组件库为已添加的组件增加「已添加」标记"
   ]
 }
