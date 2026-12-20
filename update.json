@@ -1,13 +1,13 @@
 {
   "packageName": "com.geely.stardrive",
-  "versionCode": 83,
+  "versionCode": 84,
   "versionName": "2.5.0",
   "apkUrl": "https://github.com/R9-7/StarDrive-release/releases/download/v2.5.0/StarDrive-2.5.0.apk",
-  "sha256": "b0cef517ac48e096743a3caf14d8b2c5c24e330200a9e9664f1d3a8698dada92",
-  "size": 3833453,
+  "sha256": "fc94a5193e7ac60a9066d6d0d4e606df5c9867c092982d0128c1ca1d8ef390b3",
+  "size": 3833673,
   "force": false,
   "minVersionCode": 0,
-  "publishedAt": "2026-12-20T22:18:45+08:00",
+  "publishedAt": "2026-12-20T22:34:09+08:00",
   "changelog": [
     "HUD：",
     "优化小地图出图时间",
