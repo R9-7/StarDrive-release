@@ -1,16 +1,16 @@
 {
   "packageName": "com.geely.stardrive",
-  "versionCode": 81,
-  "versionName": "2.3.19",
-  "apkUrl": "https://github.com/R9-7/StarDrive-release/releases/download/v2.3.19/StarDrive-2.3.19.apk",
-  "sha256": "0bbcee0694ff35162995191e72b79f5ff46fc3245117c3285ee32add657a512f",
-  "size": 3692866,
+  "versionCode": 82,
+  "versionName": "2.5.0",
+  "apkUrl": "https://github.com/R9-7/StarDrive-release/releases/download/v2.5.0/StarDrive-2.5.0.apk",
+  "sha256": "958e4dcee31331ff0cc6bc44275f628c67a898cbbe86192a01940bc6d89da25f",
+  "size": 3833501,
   "force": false,
   "minVersionCode": 0,
-  "publishedAt": "2026-12-18T21:12:07+08:00",
+  "publishedAt": "2026-12-20T21:58:01+08:00",
   "changelog": [
-    "优化服务区组件文字尺寸",
-    "移除近光灯、示宽灯、后雾灯组件",
-    "驾驶模式组件新增竖版"
+    "HUD：",
+    "优化小地图出图时间",
+    "修复车道显示异常"
   ]
 }
