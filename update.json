@@ -1,16 +1,16 @@
 {
   "packageName": "com.geely.stardrive",
-  "versionCode": 87,
-  "versionName": "2.5.2",
-  "apkUrl": "https://github.com/R9-7/StarDrive-release/releases/download/v2.5.2/StarDrive-2.5.2.apk",
-  "sha256": "284e300d30de8e46161d54c250303ca215b0fcde4a4dfd7d61f9a47fdeb751f9",
-  "size": 2760810,
+  "versionCode": 88,
+  "versionName": "2.5.3",
+  "apkUrl": "https://github.com/R9-7/StarDrive-release/releases/download/v2.5.3/StarDrive-2.5.3.apk",
+  "sha256": "fe3c017fc1774a8e53af9b8c6194009a21b7c7033bc65f1638d30cfe35747be2",
+  "size": 2770598,
   "force": false,
   "minVersionCode": 0,
-  "publishedAt": "2026-12-21T16:01:56+08:00",
+  "publishedAt": "2026-12-21T17:41:17+08:00",
   "changelog": [
-    "新增屏保开机自启",
-    "新增屏保桌面无操作自启",
-    "新增屏保按键多动作控制"
+    "新增应用商店功能",
+    "优化图标ui",
+    "修复小地图定位异常"
   ]
 }
