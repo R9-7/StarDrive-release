@@ -1,7 +1,20 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T16:45:32+08:00",
+  "updatedAt": "2026-12-23T16:55:57+08:00",
   "apps": [
+    {
+      "id": "com.geely.lifeControl",
+      "name": "21-23高德保活",
+      "packageName": "com.geely.lifeControl",
+      "versionName": "9",
+      "versionCode": 28,
+      "apkUrl": "https://github.com/R9-7/StarDrive-release/releases/download/apps/com.geely.lifeControl-9.apk",
+      "sha256": "b6164475f48edbebf3bb0a9f817db8ca9d5f61fc26020d651c9325fea670e89a",
+      "size": 1012051,
+      "iconBase64": "",
+      "description": "解决21-23款系统禁用高德",
+      "updatedAt": "2026-12-23T16:55:24+08:00"
+    },
     {
       "id": "carplay",
       "name": "CarPlay",
