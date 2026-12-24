@@ -1,16 +1,16 @@
 {
   "packageName": "com.geely.stardrive",
-  "versionCode": 91,
-  "versionName": "2.5.7",
-  "apkUrl": "https://github.com/R9-7/StarDrive-release/releases/download/v2.5.7/StarDrive-2.5.7.apk",
-  "sha256": "f66e801987a59341e59218c1d300aac15fbe2d6d57ac60c08e909a2329b11e78",
-  "size": 2791974,
+  "versionCode": 92,
+  "versionName": "2.5.8",
+  "apkUrl": "https://github.com/R9-7/StarDrive-release/releases/download/v2.5.8/StarDrive-2.5.8.apk",
+  "sha256": "67049f6d5b9cad5be4316ce8968813bf750ae6550068307201cefe4160a3b714",
+  "size": 2803630,
   "force": false,
   "minVersionCode": 0,
-  "publishedAt": "2026-12-23T17:28:04+08:00",
+  "publishedAt": "2026-12-24T17:59:30+08:00",
   "changelog": [
-    "HUD：",
-    "- 小地图新增路网粗细、颜色调节",
-    "注意：需要移除注入重新下载注入。路网设置后需要重启地图进程。如果地图画面未显示多重启几次即可。"
+    "修复悬浮组件拖拽问题",
+    "优化小地图稳定性",
+    "新增日志功能（长按左上角图标进入）"
   ]
 }
