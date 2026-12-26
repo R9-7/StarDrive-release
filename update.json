@@ -1,16 +1,20 @@
 {
   "packageName": "com.geely.stardrive",
-  "versionCode": 93,
-  "versionName": "2.5.9",
-  "apkUrl": "https://github.com/R9-7/StarDrive-release/releases/download/v2.5.9/StarDrive-2.5.9.apk",
-  "sha256": "b8164fdab753723e143ce341c0f18f49c806c97ece28bfbaa0782813b75199d1",
-  "size": 2811262,
+  "versionCode": 94,
+  "versionName": "2.6.0",
+  "apkUrl": "https://github.com/R9-7/StarDrive-release/releases/download/v2.6.0/StarDrive-2.6.0.apk",
+  "sha256": "1bc3f64cfd91455fb81e5810deeeea4eb14bacb3ec54d4b1d64631cb85583891",
+  "size": 2822770,
   "force": false,
   "minVersionCode": 0,
-  "publishedAt": "2026-12-25T16:39:44+08:00",
+  "publishedAt": "2026-12-26T15:16:30+08:00",
   "changelog": [
-    "- HUD小地图新增根据车速档位进行地图缩放设置。（地图缩放右侧自动）",
-    "- 优化小地图流畅性",
-    "注意：如需使用需重新注入。或者重启车机下次自动注入即可。"
+    "车辆播报：",
+    "- 新增自定义音频文件",
+    "- 修复巡航绿灯提醒无反应",
+    "- 优化布局",
+    "HUD：",
+    "- 小地图新增画面裁剪",
+    "- 优化稳定性"
   ]
 }
