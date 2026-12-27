@@ -1,20 +1,19 @@
 {
   "packageName": "com.geely.stardrive",
-  "versionCode": 94,
-  "versionName": "2.6.0",
-  "apkUrl": "https://github.com/R9-7/StarDrive-release/releases/download/v2.6.0/StarDrive-2.6.0.apk",
-  "sha256": "1bc3f64cfd91455fb81e5810deeeea4eb14bacb3ec54d4b1d64631cb85583891",
-  "size": 2822770,
+  "versionCode": 95,
+  "versionName": "2.6.1",
+  "apkUrl": "https://github.com/R9-7/StarDrive-release/releases/download/v2.6.1/StarDrive-2.6.1.apk",
+  "sha256": "390e4885662e778a794282f3d6c1c042975edc15f65cda0b1d5bd4d7bb524b07",
+  "size": 2906080,
   "force": false,
   "minVersionCode": 0,
-  "publishedAt": "2026-12-26T15:18:43+08:00",
+  "publishedAt": "2026-12-27T18:07:02+08:00",
   "changelog": [
-    "车辆播报：",
-    "- 新增自定义音频文件",
-    "- 修复巡航绿灯提醒无反应",
-    "- 优化布局",
     "HUD：",
-    "- 小地图新增画面裁剪（更新后可能需要裁剪下小地图画面使用）",
-    "- 优化稳定性"
+    "修复巡航当前车道不显示",
+    "小部件：",
+    "新增空调卡片",
+    "悬浮组件：",
+    "新增延迟投放"
   ]
 }
