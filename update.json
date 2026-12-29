@@ -1,19 +1,16 @@
 {
   "packageName": "com.geely.stardrive",
-  "versionCode": 95,
-  "versionName": "2.6.1",
-  "apkUrl": "https://github.com/R9-7/StarDrive-release/releases/download/v2.6.1/StarDrive-2.6.1.apk",
-  "sha256": "390e4885662e778a794282f3d6c1c042975edc15f65cda0b1d5bd4d7bb524b07",
-  "size": 2906080,
+  "versionCode": 96,
+  "versionName": "2.6.2",
+  "apkUrl": "https://github.com/R9-7/StarDrive-release/releases/download/v2.6.2/StarDrive-2.6.2.apk",
+  "sha256": "888f3e951162c55933753e441faeef5e2e2196a1a6feadab493320d17ec91431",
+  "size": 2952200,
   "force": false,
   "minVersionCode": 0,
-  "publishedAt": "2026-12-27T18:07:02+08:00",
+  "publishedAt": "2026-12-29T13:54:28+08:00",
   "changelog": [
     "HUD：",
-    "修复巡航当前车道不显示",
-    "小部件：",
-    "新增空调卡片",
-    "悬浮组件：",
-    "新增延迟投放"
+    "适配24-25款（小地图暂未兼容，有问题抖音群反馈）",
+    "优化频谱稳定性"
   ]
 }
