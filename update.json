@@ -1,16 +1,17 @@
 {
   "packageName": "com.geely.stardrive",
-  "versionCode": 96,
-  "versionName": "2.6.2",
-  "apkUrl": "https://github.com/R9-7/StarDrive-release/releases/download/v2.6.2/StarDrive-2.6.2.apk",
-  "sha256": "888f3e951162c55933753e441faeef5e2e2196a1a6feadab493320d17ec91431",
-  "size": 2952200,
+  "versionCode": 97,
+  "versionName": "2.6.3",
+  "apkUrl": "https://github.com/R9-7/StarDrive-release/releases/download/v2.6.3/StarDrive-2.6.3.apk",
+  "sha256": "e80c97d55f443c1e3ca91737d087025abf7906da9bee276eda0e0cba075ef2fc",
+  "size": 2976456,
   "force": false,
   "minVersionCode": 0,
-  "publishedAt": "2026-12-29T13:54:28+08:00",
+  "publishedAt": "2026-12-30T15:23:22+08:00",
   "changelog": [
     "HUD：",
-    "适配24-25款（小地图暂未兼容，有问题抖音群反馈）",
-    "优化频谱稳定性"
+    "小地图适配24-25款",
+    "通用：",
+    "新增接管原车旋钮（暂时没适配24-25）"
   ]
 }
