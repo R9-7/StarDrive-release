@@ -1,17 +1,22 @@
 {
   "packageName": "com.geely.stardrive",
-  "versionCode": 97,
-  "versionName": "2.6.3",
-  "apkUrl": "https://github.com/R9-7/StarDrive-release/releases/download/v2.6.3/StarDrive-2.6.3.apk",
-  "sha256": "e80c97d55f443c1e3ca91737d087025abf7906da9bee276eda0e0cba075ef2fc",
-  "size": 2976456,
+  "versionCode": 98,
+  "versionName": "2.6.5",
+  "apkUrl": "https://github.com/R9-7/StarDrive-release/releases/download/v2.6.5/StarDrive-2.6.5.apk",
+  "sha256": "74a6b76ce49d6d855685de27a1b766304e26dbeaf662be624837edfc87bbcc55",
+  "size": 3009740,
   "force": false,
   "minVersionCode": 0,
-  "publishedAt": "2026-12-30T15:23:22+08:00",
+  "publishedAt": "2027-01-01T21:50:27+08:00",
   "changelog": [
     "HUD：",
-    "小地图适配24-25款",
+    "修复路口放大图不显示",
+    "修复自动驻车不显示（21-23）",
     "通用：",
-    "新增接管原车旋钮（暂时没适配24-25）"
+    "适配24款旋钮接管（音量调节暂未适配）",
+    "优化旋钮弹窗ui",
+    "旋钮新增快速启动应用",
+    "优化稳定性",
+    "注意：路口放大图修复需要移除注入重新下载注入或者等待下次启动车机"
   ]
 }
