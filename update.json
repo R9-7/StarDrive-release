@@ -1,22 +1,22 @@
 {
   "packageName": "com.geely.stardrive",
-  "versionCode": 98,
-  "versionName": "2.6.5",
-  "apkUrl": "https://github.com/R9-7/StarDrive-release/releases/download/v2.6.5/StarDrive-2.6.5.apk",
-  "sha256": "74a6b76ce49d6d855685de27a1b766304e26dbeaf662be624837edfc87bbcc55",
-  "size": 3009740,
+  "versionCode": 99,
+  "versionName": "2.6.6",
+  "apkUrl": "https://github.com/R9-7/StarDrive-release/releases/download/v2.6.6/StarDrive-2.6.6.apk",
+  "sha256": "e611dbd402a8a828c020d157cc0c6612f3ad166905ab0cc6e2ddf136f941ec4b",
+  "size": 3072003,
   "force": false,
   "minVersionCode": 0,
-  "publishedAt": "2027-01-01T21:50:27+08:00",
+  "publishedAt": "2027-01-02T18:38:34+08:00",
   "changelog": [
     "HUD：",
-    "修复路口放大图不显示",
-    "修复自动驻车不显示（21-23）",
+    "- 路线指引路线预告拆分为独立组件",
+    "- 剩余里程拆分为剩余时间与剩余里程，并新增图标",
+    "- 新增导航当前道路组件",
+    "- 优化编辑区稳定性",
+    "- 音量组件适配24-25",
     "通用：",
-    "适配24款旋钮接管（音量调节暂未适配）",
-    "优化旋钮弹窗ui",
-    "旋钮新增快速启动应用",
-    "优化稳定性",
-    "注意：路口放大图修复需要移除注入重新下载注入或者等待下次启动车机"
+    "- 旋钮适配 24 款音量调节",
+    "- 旋钮新增媒体切歌暂停"
   ]
 }
